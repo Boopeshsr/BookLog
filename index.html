@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booklog</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="navbar">
+        <h1>BookLog</h1>
+    </div>
+    <div class="popup-overlay"></div>
+    <div class="popup-box">
+        <h2>Add Book</h2>
+        <form>
+            <input type="text" placeholder="Book Title" id="book-title-input">
+            <input type="text" placeholder="Book Author" id="book-author-input">
+            <textarea id="short-des-input" placeholder="Short Descryption"></textarea>
+           <div class="btn-row">
+            <button id="add-book">Add</button>
+            <button id="del-book">Cancel</button>
+           </div> 
+        </form>
+    </div> 
+    <div class="container">
+    <div class="book-container">
+        <h2>Alchemist</h2>
+        <h3>Paulo Coelho</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores earum voluptas saepe optio consectetur aliquid blanditiis fuga quas provident facilis labore explicabo perferendis, laudantium cumque suscipit, ex recusandae, eum beatae!</p>
+        <button>Delete</button>
+    </div>
+    </div>
+
+    <button class="add-btn" id="add-popup">+</button>
+</body>
+</html>
